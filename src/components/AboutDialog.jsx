@@ -28,8 +28,7 @@ const AboutText = () => {
     <>
       <p>
         Our camera captures the West 22nd Street and South Aldrich Avenue
-        intersection in Minneapolis, Minnesota. The camera is active from
-        morning until night, 7 days a week. Recorded video is available from{' '}
+        intersection in Minneapolis, Minnesota. Recorded video is available from{' '}
         {period}.
       </p>
       <p>
