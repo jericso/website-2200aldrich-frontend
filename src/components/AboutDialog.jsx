@@ -44,7 +44,7 @@ const AboutDialog = ({ showAbout, onClose }) => {
     <Modal show={showAbout} onHide={onClose}>
       <Modal.Header closeButton>
         <Modal.Title>
-          <h3>2200 Aldrich Avenue South</h3>
+          <h3>2200 Aldrich</h3>
         </Modal.Title>
       </Modal.Header>
       <Modal.Body className="reading-text">

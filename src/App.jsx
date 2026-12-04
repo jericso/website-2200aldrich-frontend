@@ -30,8 +30,8 @@ function App() {
           <Col>
             <h1>
               {/* Abbreviated on phones so the title fits on one line */}
-              <span className="d-none d-sm-inline">2200 Aldrich Avenue South</span>
-              <span className="d-sm-none">2200 Aldrich Ave S</span>
+              <span className="d-none d-sm-inline">2200 Aldrich</span>
+              <span className="d-sm-none">2200 Aldrich</span>
             </h1>
           </Col>
         </Row>
