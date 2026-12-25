@@ -1,0 +1,62 @@
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="-6 -4 132 132" width="240" height="240" fill="none">
+  <defs>
+    <!-- Antique Woodcut / Copperplate Ink Texture -->
+    <filter id="antiqueWoodcut" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.085" numOctaves="3" seed="21" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.2" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <clipPath id="flagClip">
+      <path d="M64 16C75 11 97 21 108 15V47C97 53 75 43 64 48V16Z"/>
+    </clipPath>
+    <clipPath id="waterClip">
+      <path d="M0 0H120V100C112 100 108 94 100 94C92 94 88 100 80 100C72 100 68 94 60 94C52 94 48 100 40 100C32 100 28 94 20 94C12 94 8 100 0 100V0Z"/>
+    </clipPath>
+    <clipPath id="buoyDome">
+      <path d="M22 104C22 75.595 40.595 54 60 54C79.405 54 98 75.595 98 104H22Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Cream background so the icon stays visible on dark browser tabs -->
+  <rect x="-6" y="-4" width="132" height="132" rx="24" fill="#faf6ee"/>
+
+  <g filter="url(#antiqueWoodcut)">
+    <!-- Turned Nautical Masthead Acorn/Ball Finial & Wooden Spar -->
+    <circle cx="60" cy="8.5" r="3.5" fill="#1c1917"/>
+    <path d="M55.5 13.5H64.5" stroke="#1c1917" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M58 14L56.2 56H63.8L62 14H58Z" fill="#1c1917"/>
+    <!-- Woodgrain / Engraving lines on spar -->
+    <path d="M59.5 22V48" stroke="#faf6ee" stroke-width="0.9" stroke-dasharray="6 4" opacity="0.65"/>
+
+    <!-- Waving Diver-Down Flag with Antique Engraved Shading -->
+    <g clip-path="url(#flagClip)">
+      <path d="M64 16C75 11 97 21 108 15V47C97 53 75 43 64 48V16Z" fill="#faf6ee"/>
+      <!-- Engraved horizontal woodcut shading lines -->
+      <path d="M66 22H106M66 27H106M66 32H106M66 37H106M66 42H106" stroke="#1c1917" stroke-width="1.1" stroke-dasharray="4 3" opacity="0.38"/>
+      <!-- Bold Curved Diagonal Stripe -->
+      <path d="M65 16C78 21 93 36 107 47" stroke="#1c1917" stroke-width="11" stroke-linecap="square"/>
+    </g>
+    <path d="M64 16C75 11 97 21 108 15V47C97 53 75 43 64 48V16Z" stroke="#1c1917" stroke-width="4.5" stroke-linejoin="round"/>
+
+    <!-- Buoy Clipped at Waterline with Heavy Antique Woodcut Hatching -->
+    <g clip-path="url(#waterClip)">
+      <g clip-path="url(#buoyDome)">
+        <rect x="20" y="52" width="80" height="54" fill="#faf6ee"/>
+        <!-- Classic Diagonal Band & Buoy Circle -->
+        <path d="M32 54L56 104H72L48 54H32Z" fill="#1c1917"/>
+        <circle cx="82" cy="74" r="10.5" fill="#1c1917"/>
+        <!-- Dense Antique Cross-Hatching along Left Shadow Side -->
+        <path d="M31 63L37 69M29 69L37 77M27 75L37 85M25 81L37 93M24 88L35 99M23 94L30 101" stroke="#1c1917" stroke-width="1.7" stroke-linecap="round"/>
+        <path d="M34 65L27 72M36 72L25 83M37 80L24 93M36 89L27 98" stroke="#1c1917" stroke-width="1.1" stroke-linecap="round" opacity="0.75"/>
+        <!-- Right Rim Shading Hatching -->
+        <path d="M89 62L93 66M92 69L96 73M93 77L97 81M92 85L96 89M90 92L95 97" stroke="#1c1917" stroke-width="1.5" stroke-linecap="round"/>
+      </g>
+      <!-- Double-line antique engraved rim effect -->
+      <path d="M22 104C22 75.595 40.595 54 60 54C79.405 54 98 75.595 98 104" stroke="#1c1917" stroke-width="5" stroke-linecap="round"/>
+    </g>
+
+    <!-- Antique Charted Treasure-Map Waterlines -->
+    <path d="M10 97C14 94 16 94 20 94C28 94 32 100 40 100C48 100 52 94 60 94C68 94 72 100 80 100C88 100 92 94 100 94C104 94 106 94 110 97" stroke="#1c1917" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 5.5"/>
+    <path d="M16 108C20 105 22 105 26 105C34 105 38 111 46 111C54 111 58 105 66 105C74 105 78 111 86 111C92 111 96 107 104 106" stroke="#1c1917" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 6"/>
+    <path d="M28 116C34 114.5 38 117 44 117C52 117 56 114 64 114C72 114 76 116.5 84 116.5C88 116.5 91 115.5 94 115" stroke="#1c1917" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3.5 5" opacity="0.8"/>
+  </g>
+</svg>
