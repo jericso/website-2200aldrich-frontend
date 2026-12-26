@@ -60,7 +60,7 @@ function App() {
         <Row>
           <Col>
             <Camera
-              srcValue={'https://streams.2200aldrich.com/aldrich-north/'}
+              srcValue={`${import.meta.env.VITE_STREAM_BASE_URL}/aldrich-north/`}
               title={'Camera 1 - Looking North'}
             />
           </Col>
