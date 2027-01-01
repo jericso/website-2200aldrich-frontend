@@ -38,10 +38,10 @@ export default defineConfig(({ mode }) => ({
     cspPlugin(loadEnv(mode, process.cwd()).VITE_STREAM_BASE_URL),
   ],
   server: {
-    // Forward API calls to website-prolegoma-backend during development.
+    // Forward API calls to website-2200aldrich-backend during development.
     proxy: {
       '/api': {
-        target: 'http://localhost:3003',
+        target: 'http://localhost:3006',
         changeOrigin: true,
       },
     },
